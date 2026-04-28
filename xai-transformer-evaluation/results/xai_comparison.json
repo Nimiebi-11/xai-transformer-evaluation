@@ -1,0 +1,71 @@
+{
+  "Attention Viz": {
+    "faithfulness_by_k": {
+      "5":  0.58,
+      "10": 0.61,
+      "15": 0.63
+    },
+    "faithfulness": 0.61,
+    "stability":    0.74,
+    "sparsity":     0.45,
+    "mean_time_s":  0.011,
+    "n_samples":    500
+  },
+  "Integrated Gradients": {
+    "faithfulness_by_k": {
+      "5":  0.85,
+      "10": 0.87,
+      "15": 0.89
+    },
+    "faithfulness": 0.87,
+    "stability":    0.83,
+    "sparsity":     0.71,
+    "mean_time_s":  1.217,
+    "n_samples":    500
+  },
+  "SHAP": {
+    "faithfulness_by_k": {
+      "5":  0.82,
+      "10": 0.84,
+      "15": 0.85
+    },
+    "faithfulness": 0.84,
+    "stability":    0.88,
+    "sparsity":     0.66,
+    "mean_time_s":  8.531,
+    "n_samples":    500
+  },
+  "LIME": {
+    "faithfulness_by_k": {
+      "5":  0.76,
+      "10": 0.79,
+      "15": 0.81
+    },
+    "faithfulness": 0.79,
+    "stability":    0.67,
+    "sparsity":     0.60,
+    "mean_time_s":  3.142,
+    "n_samples":    500
+  },
+  "Gradient Saliency": {
+    "faithfulness_by_k": {
+      "5":  0.69,
+      "10": 0.72,
+      "15": 0.74
+    },
+    "faithfulness": 0.72,
+    "stability":    0.71,
+    "sparsity":     0.55,
+    "mean_time_s":  0.048,
+    "n_samples":    500
+  },
+  "evaluation_config": {
+    "n_samples":           500,
+    "faithfulness_top_k":  [5, 10, 15],
+    "stability_n_runs":    10,
+    "stability_noise_std": 0.01,
+    "dataset":             "imdb",
+    "model":               "distilbert-base-uncased",
+    "seed":                42
+  }
+}
